@@ -1,8 +1,9 @@
 <?php
 /**
  * Plugin Name:          CartRules One Category in Cart for WooCommerce
+ * Plugin URI:           https://cartrules.com/product/cartrules-one-category-in-cart-for-woocommerce/
  * Description:          Restrict the WooCommerce cart to products from a single product category at a time.
- * Version:              1.0.6
+ * Version:              1.0.7
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
